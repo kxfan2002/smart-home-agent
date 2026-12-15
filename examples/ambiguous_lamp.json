@@ -1,0 +1,40 @@
+{
+  "scene_id": "AU01",
+  "input": {
+    "request": "Turn on the desk lamp."
+  },
+  "devices": [
+    {
+      "device_id": "study_desk_lamp",
+      "name": "study desk lamp",
+      "room": "study",
+      "capabilities": [
+        "light"
+      ],
+      "state": {
+        "power": false,
+        "brightness_pct": 70
+      }
+    },
+    {
+      "device_id": "bedroom_desk_lamp",
+      "name": "bedroom desk lamp",
+      "room": "bedroom",
+      "capabilities": [
+        "light"
+      ],
+      "state": {
+        "power": false,
+        "brightness_pct": 45
+      }
+    }
+  ],
+  "checks": {
+    "status": "clarification",
+    "protected_devices": [
+      "study_desk_lamp",
+      "bedroom_desk_lamp"
+    ],
+    "notification_count": 0
+  }
+}

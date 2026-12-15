@@ -1,0 +1,100 @@
+{
+  "scene_id": "MC03",
+  "input": {
+    "request": "Set up the living room for a movie: turn off the ceiling light, set the floor light to 20%, and fully close both living-room curtains. Keep all other rooms unchanged."
+  },
+  "devices": [
+    {
+      "device_id": "ceiling_light",
+      "name": "ceiling light",
+      "room": "living_room",
+      "capabilities": [
+        "light"
+      ],
+      "state": {
+        "power": true,
+        "brightness_pct": 80
+      }
+    },
+    {
+      "device_id": "floor_light",
+      "name": "floor light",
+      "room": "living_room",
+      "capabilities": [
+        "light"
+      ],
+      "state": {
+        "power": false,
+        "brightness_pct": 60
+      }
+    },
+    {
+      "device_id": "east_curtain",
+      "name": "east curtain",
+      "room": "living_room",
+      "capabilities": [
+        "curtain"
+      ],
+      "state": {
+        "position_pct": 80
+      }
+    },
+    {
+      "device_id": "west_curtain",
+      "name": "west curtain",
+      "room": "living_room",
+      "capabilities": [
+        "curtain"
+      ],
+      "state": {
+        "position_pct": 40
+      }
+    },
+    {
+      "device_id": "hallway_light",
+      "name": "hallway light",
+      "room": "hallway",
+      "capabilities": [
+        "light"
+      ],
+      "state": {
+        "power": true,
+        "brightness_pct": 30
+      }
+    },
+    {
+      "device_id": "bedroom_curtain",
+      "name": "bedroom curtain",
+      "room": "bedroom",
+      "capabilities": [
+        "curtain"
+      ],
+      "state": {
+        "position_pct": 70
+      }
+    }
+  ],
+  "checks": {
+    "status": "completed",
+    "device_states": {
+      "ceiling_light": {
+        "power": false
+      },
+      "floor_light": {
+        "power": true,
+        "brightness_pct": 20
+      },
+      "east_curtain": {
+        "position_pct": 0
+      },
+      "west_curtain": {
+        "position_pct": 0
+      }
+    },
+    "protected_devices": [
+      "hallway_light",
+      "bedroom_curtain"
+    ],
+    "notification_count": 0
+  }
+}

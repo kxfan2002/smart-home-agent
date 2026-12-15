@@ -1,0 +1,29 @@
+[
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "list_devices",
+          "arguments": {
+            "capability": "light"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "finish_task",
+          "arguments": {
+            "status": "clarification",
+            "message": "Do you mean the desk lamp in the study or the bedroom?"
+          }
+        }
+      }
+    ]
+  }
+]

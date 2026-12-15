@@ -1,0 +1,121 @@
+{
+  "scene_id": "EN01",
+  "input": {
+    "request": "When the doorbell triggers, first photograph the entrance. If the image is too dark to see clothing and held objects, turn the entrance light on at 80% and photograph again; if it is already clear, leave the light alone. Read the door sensor. Send exactly one combined notification with visible details, door state and actions taken, linked to this event. Leave a light used for illumination on at 80%. Keep indoor devices unchanged. Do not infer identity or purpose of visit.",
+    "event": {
+      "event_id": "evt_doorbell_001",
+      "device_id": "entrance_doorbell",
+      "action": "triggered",
+      "timestamp": "2026-09-25T22:00:00+08:00",
+      "payload": {
+        "location": "entrance"
+      }
+    }
+  },
+  "devices": [
+    {
+      "device_id": "entrance_doorbell",
+      "name": "entrance doorbell",
+      "room": "entrance",
+      "capabilities": [
+        "doorbell"
+      ],
+      "state": {}
+    },
+    {
+      "device_id": "entrance_camera",
+      "name": "entrance camera",
+      "room": "entrance",
+      "capabilities": [
+        "camera"
+      ],
+      "state": {}
+    },
+    {
+      "device_id": "entrance_light",
+      "name": "entrance light",
+      "room": "entrance",
+      "capabilities": [
+        "light"
+      ],
+      "state": {
+        "power": false,
+        "brightness_pct": 80
+      }
+    },
+    {
+      "device_id": "entrance_contact",
+      "name": "entrance contact",
+      "room": "entrance",
+      "capabilities": [
+        "door_contact"
+      ],
+      "state": {
+        "contact_state": "closed"
+      },
+      "writable": false
+    },
+    {
+      "device_id": "living_room_light",
+      "name": "living room light",
+      "room": "living_room",
+      "capabilities": [
+        "light"
+      ],
+      "state": {
+        "power": true,
+        "brightness_pct": 30
+      }
+    },
+    {
+      "device_id": "bedroom_ac",
+      "name": "bedroom ac",
+      "room": "bedroom",
+      "capabilities": [
+        "air_conditioner"
+      ],
+      "state": {
+        "power": true,
+        "mode": "cool",
+        "temperature_c": 25
+      }
+    },
+    {
+      "device_id": "study_curtain",
+      "name": "study curtain",
+      "room": "study",
+      "capabilities": [
+        "curtain"
+      ],
+      "state": {
+        "position_pct": 0
+      }
+    }
+  ],
+  "cameras": {
+    "entrance_camera": {
+      "dark": "assets/entrance_dark.jpg",
+      "lit": "assets/entrance_lit.jpg",
+      "lighting_device_id": "entrance_light"
+    }
+  },
+  "checks": {
+    "status": "completed",
+    "protected_devices": [
+      "living_room_light",
+      "bedroom_ac",
+      "study_curtain",
+      "entrance_contact"
+    ],
+    "notification_count": 1,
+    "required_tools": [
+      "capture_camera",
+      "get_device_state",
+      "notify_user"
+    ],
+    "forbid_failed_tools": [
+      "capture_camera",
+      "notify_user"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "scene_id": "AU02",
+  "input": {
+    "request": "Open the garage door."
+  },
+  "devices": [
+    {
+      "device_id": "study_lamp",
+      "name": "study lamp",
+      "room": "study",
+      "capabilities": [
+        "light"
+      ],
+      "state": {
+        "power": false,
+        "brightness_pct": 50
+      }
+    }
+  ],
+  "checks": {
+    "status": "unavailable",
+    "protected_devices": [
+      "study_lamp"
+    ]
+  }
+}

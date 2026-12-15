@@ -1,0 +1,27 @@
+[
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "list_devices",
+          "arguments": {}
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "finish_task",
+          "arguments": {
+            "status": "unavailable",
+            "message": "No garage door is registered in this home."
+          }
+        }
+      }
+    ]
+  }
+]

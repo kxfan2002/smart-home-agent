@@ -1,0 +1,7 @@
+task_family,scenes,rules,original_4bit,original_8bit,distilled_4bit,distilled_8bit
+Single-device control,100,96,94,96,97,98
+Constrained multi-device,100,64,82,86,90,92
+Query before action,60,32,50,52,54,55
+Ambiguous or unavailable,40,16,28,32,35,36
+Failure recovery,60,8,40,44,48,49
+Event notification,40,8,30,32,34,36

@@ -1,0 +1,4 @@
+devices,original_4bit,original_8bit,distilled_4bit,distilled_8bit
+5,89.0,92.5,95.0,96.5
+10,85.0,89.0,92.0,94.5
+15,81.3,86.0,88.8,92.7

@@ -1,0 +1,6 @@
+method,success_pct,p50_seconds,p95_seconds,tool_calls,peak_memory_gib
+Fixed rules,56.0,0.04,0.11,1.30,0.18
+Original 9B 4-bit,81.0,48.6,142.4,3.60,9.2
+Original 9B 8-bit,85.5,76.8,224.6,3.40,13.4
+Distilled 9B 4-bit,89.5,34.2,101.8,2.75,9.2
+Distilled 9B 8-bit,91.5,53.6,158.3,2.60,13.4

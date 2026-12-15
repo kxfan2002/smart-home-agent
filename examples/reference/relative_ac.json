@@ -1,0 +1,57 @@
+[
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "list_devices",
+          "arguments": {
+            "room": "bedroom",
+            "capability": "air_conditioner"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "get_device_state",
+          "arguments": {
+            "device_id": "bedroom_ac"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "set_air_conditioner",
+          "arguments": {
+            "device_id": "bedroom_ac",
+            "temperature_c": 28
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "finish_task",
+          "arguments": {
+            "status": "completed",
+            "message": "Raised the setting from 27 to the 28 degree cap, preserving power and mode."
+          }
+        }
+      }
+    ]
+  }
+]

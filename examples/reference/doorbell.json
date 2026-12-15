@@ -1,0 +1,109 @@
+[
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "list_devices",
+          "arguments": {
+            "room": "entrance"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "capture_camera",
+          "arguments": {
+            "device_id": "entrance_camera"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "get_device_state",
+          "arguments": {
+            "device_id": "entrance_light"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "set_light",
+          "arguments": {
+            "device_id": "entrance_light",
+            "power": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "capture_camera",
+          "arguments": {
+            "device_id": "entrance_camera"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "get_device_state",
+          "arguments": {
+            "device_id": "entrance_contact"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "notify_user",
+          "arguments": {
+            "event_id": "evt_doorbell_001",
+            "message": "REFERENCE REPLAY ONLY: two camera captures requested, entrance light switched on at its saved 80% setting, and door sensor reported closed. Visual content has not been interpreted by a model in replay mode."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "finish_task",
+          "arguments": {
+            "status": "completed",
+            "message": "Reference replay finished. Inspect the trace; this is not a model-generated visual description."
+          }
+        }
+      }
+    ]
+  }
+]

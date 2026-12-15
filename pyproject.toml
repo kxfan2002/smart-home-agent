@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ierg5230-home-agent"
+version = "0.1.0"
+description = "LoRA SFT and local inference for a tool-using smart-home agent"
+requires-python = ">=3.10"
+dependencies = ["jsonschema>=4.23,<5", "Pillow>=10.4,<13"]
+
+[project.optional-dependencies]
+mlx = ["mlx-vlm==0.8.4", "transformers==5.14.0", "torch>=2.6,<3", "torchvision>=0.21,<1"]
+train = ["mlx-vlm[train]==0.8.4", "transformers==5.14.0", "torch>=2.6,<3", "torchvision>=0.21,<1"]
+dev = ["pytest>=8,<10", "ruff>=0.9,<1"]
+
+[project.scripts]
+home-agent = "home_agent.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/home_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

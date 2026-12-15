@@ -1,0 +1,46 @@
+{
+  "scene_id": "CUSTOM01",
+  "input": {
+    "request": "Turn on the study humidifier and set its target humidity to 45%."
+  },
+  "devices": [
+    {
+      "device_id": "study_humidifier",
+      "name": "study humidifier",
+      "room": "study",
+      "capabilities": [
+        "humidifier"
+      ],
+      "state": {
+        "power": false,
+        "target_humidity_pct": 35
+      }
+    }
+  ],
+  "custom_tools": [
+    {
+      "name": "set_humidifier",
+      "description": "Set humidifier power and target relative humidity in percent. Omitted fields stay unchanged.",
+      "capability": "humidifier",
+      "properties": {
+        "power": {
+          "type": "boolean"
+        },
+        "target_humidity_pct": {
+          "type": "integer",
+          "minimum": 30,
+          "maximum": 70
+        }
+      }
+    }
+  ],
+  "checks": {
+    "status": "completed",
+    "device_states": {
+      "study_humidifier": {
+        "power": true,
+        "target_humidity_pct": 45
+      }
+    }
+  }
+}

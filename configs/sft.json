@@ -1,0 +1,26 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "data_directory": "../data/sft",
+  "output_directory": "../adapters/home-agent",
+  "epochs": 3,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "learning_rate": 0.0002,
+  "lora_rank": 32,
+  "lora_alpha": 64,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj", "k_proj", "v_proj", "o_proj",
+    "gate_proj", "up_proj", "down_proj"
+  ],
+  "max_seq_length": 8192,
+  "gradient_checkpointing": true,
+  "enable_thinking": false,
+  "quantization_bits": null,
+  "quantization_group_size": 64,
+  "seed": 42,
+  "report_every": 10,
+  "save_every": 100,
+  "validation_every": 100,
+  "preprocess_cache_size": 16
+}

@@ -1,0 +1,5 @@
+configuration,original_4bit,original_8bit,distilled_4bit,distilled_8bit
+Familiar configurations,92.0,95.0,97.0,98.0
+New device instances,86.0,91.0,95.0,96.0
+New capability combinations,80.0,85.0,91.0,94.0
+New capabilities,66.0,71.0,75.0,78.0

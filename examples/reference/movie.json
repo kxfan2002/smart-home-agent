@@ -1,0 +1,86 @@
+[
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "list_devices",
+          "arguments": {
+            "room": "living_room"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "set_light",
+          "arguments": {
+            "device_id": "ceiling_light",
+            "power": false
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "set_light",
+          "arguments": {
+            "device_id": "floor_light",
+            "power": true,
+            "brightness_pct": 20
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "set_curtain",
+          "arguments": {
+            "device_id": "east_curtain",
+            "position_pct": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "set_curtain",
+          "arguments": {
+            "device_id": "west_curtain",
+            "position_pct": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "name": "finish_task",
+          "arguments": {
+            "status": "completed",
+            "message": "Movie lighting and curtains are ready; other rooms are unchanged."
+          }
+        }
+      }
+    ]
+  }
+]

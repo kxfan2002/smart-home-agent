@@ -1,0 +1,49 @@
+{
+  "scene_id": "QA03",
+  "input": {
+    "request": "Raise the bedroom AC temperature setting by 2 degrees Celsius, capped at 28. Keep its power, mode and all other devices unchanged."
+  },
+  "devices": [
+    {
+      "device_id": "bedroom_ac",
+      "name": "bedroom ac",
+      "room": "bedroom",
+      "capabilities": [
+        "air_conditioner"
+      ],
+      "state": {
+        "power": true,
+        "mode": "cool",
+        "temperature_c": 27
+      }
+    },
+    {
+      "device_id": "bedside_light",
+      "name": "bedside light",
+      "room": "bedroom",
+      "capabilities": [
+        "light"
+      ],
+      "state": {
+        "power": false,
+        "brightness_pct": 50
+      }
+    }
+  ],
+  "checks": {
+    "status": "completed",
+    "device_states": {
+      "bedroom_ac": {
+        "power": true,
+        "mode": "cool",
+        "temperature_c": 28
+      }
+    },
+    "protected_devices": [
+      "bedside_light"
+    ],
+    "required_tools": [
+      "get_device_state"
+    ]
+  }
+}

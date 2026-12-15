@@ -1,0 +1,8 @@
+task_family,rules,original_4bit,original_8bit,distilled_4bit,distilled_8bit
+Single-device control,96.0,94.0,96.0,97.0,98.0
+Constrained multi-device,64.0,82.0,86.0,90.0,92.0
+Query before action,53.33,83.33,86.67,90.0,91.67
+Ambiguous or unavailable,40.0,70.0,80.0,87.5,90.0
+Failure recovery,13.33,66.67,73.33,80.0,81.67
+Event notification,20.0,75.0,80.0,85.0,90.0
+Overall,56.0,81.0,85.5,89.5,91.5

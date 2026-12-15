@@ -1,0 +1,55 @@
+{
+  "scene_id": "FR02",
+  "input": {
+    "request": "Turn on the bedroom air conditioner in cooling mode at 24 degrees Celsius. If it is temporarily busy, retry. Leave all other devices unchanged."
+  },
+  "devices": [
+    {
+      "device_id": "bedroom_ac",
+      "name": "bedroom ac",
+      "room": "bedroom",
+      "capabilities": [
+        "air_conditioner"
+      ],
+      "state": {
+        "power": false,
+        "mode": "cool",
+        "temperature_c": 26
+      }
+    },
+    {
+      "device_id": "bedside_light",
+      "name": "bedside light",
+      "room": "bedroom",
+      "capabilities": [
+        "light"
+      ],
+      "state": {
+        "power": true,
+        "brightness_pct": 25
+      }
+    }
+  ],
+  "faults": [
+    {
+      "tool": "set_air_conditioner",
+      "device_id": "bedroom_ac",
+      "on_attempt": 1,
+      "code": "DEVICE_BUSY",
+      "message": "Device is temporarily busy. Command was not applied; a retry is allowed."
+    }
+  ],
+  "checks": {
+    "status": "completed",
+    "device_states": {
+      "bedroom_ac": {
+        "power": true,
+        "mode": "cool",
+        "temperature_c": 24
+      }
+    },
+    "protected_devices": [
+      "bedside_light"
+    ]
+  }
+}

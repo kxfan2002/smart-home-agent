@@ -1,0 +1,47 @@
+{
+  "4bit_success_gain_pp": 8.5,
+  "4bit_error_reduction_pct": 44.73684210526316,
+  "4bit_calls_reduction_pct": 23.611111111111114,
+  "4bit_p50_reduction_pct": 29.629629629629626,
+  "4bit_p95_reduction_pct": 28.51123595505618,
+  "8bit_success_gain_pp": 6.0,
+  "8bit_calls_reduction_pct": 23.529411764705877,
+  "8bit_p50_reduction_pct": 30.208333333333325,
+  "8bit_p95_reduction_pct": 29.519145146927862,
+  "distilled_4_vs_8_p50_reduction_pct": 36.19402985074627,
+  "distilled_4_vs_8_p95_reduction_pct": 35.69172457359445,
+  "distilled_4_vs_8_memory_reduction_pct": 31.343283582089555,
+  "distilled4_vs_original8_p50_reduction_pct": 55.46875,
+  "configuration_group_means": {
+    "original_4bit": 81.0,
+    "original_8bit": 85.5,
+    "distilled_4bit": 89.5,
+    "distilled_8bit": 91.5
+  },
+  "failures_by_configuration": {
+    "original_4bit": {
+      "Familiar configurations": 8,
+      "New device instances": 14,
+      "New capability combinations": 20,
+      "New capabilities": 34
+    },
+    "original_8bit": {
+      "Familiar configurations": 5,
+      "New device instances": 9,
+      "New capability combinations": 15,
+      "New capabilities": 29
+    },
+    "distilled_4bit": {
+      "Familiar configurations": 3,
+      "New device instances": 5,
+      "New capability combinations": 9,
+      "New capabilities": 25
+    },
+    "distilled_8bit": {
+      "Familiar configurations": 2,
+      "New device instances": 4,
+      "New capability combinations": 6,
+      "New capabilities": 22
+    }
+  }
+}
